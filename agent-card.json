@@ -1,0 +1,69 @@
+{
+  "name": "BEZEN Reply Reader",
+  "description": "Reads a prospect reply to a sales email before anyone answers it. Decides whether the next message may go out automatically, must go to a human, or must not be sent at all. Every decision is recorded on Concordium testnet without the reply text, and the agent stops if its owner revokes it in the registry.",
+  "url": "https://raw.githubusercontent.com/cozion1/bezen-accountable-agent/main/agent-card.json",
+  "version": "0.1.0",
+  "defaultInputModes": [
+    "text/markdown",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/markdown",
+    "application/json"
+  ],
+  "authentication": {
+    "schemes": []
+  },
+  "skills": [
+    {
+      "id": "read-reply",
+      "name": "Read a prospect reply",
+      "description": "Returns the state behind the reply, what not to do next, and send = auto | human | none.",
+      "tags": [
+        "sales",
+        "triage",
+        "human-handoff"
+      ]
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "extensions": [
+      {
+        "uri": "https://docs.concordium.com/a2a-extensions/concordium-badge/v1",
+        "description": "Verified by Concordium badge — on-chain agent identity in a CIS-8004 registry",
+        "required": false,
+        "params": {
+          "tokenAddress": "ccd:4221332d34e1694168c2a0c0b3fd0f27/cis-2:JyP9XqBaPzbydZm2Wkpg3",
+          "owner": {
+            "account": "ccd:4221332d34e1694168c2a0c0b3fd0f27:3ibMtMrsA39E75eiTSMyTVXiUfdEpFBAvsnDG2PdY3jAHDtpv1"
+          },
+          "agentWallet": "ccd:4221332d34e1694168c2a0c0b3fd0f27:3ibMtMrsA39E75eiTSMyTVXiUfdEpFBAvsnDG2PdY3jAHDtpv1",
+          "contracts": {
+            "cis8004": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0",
+            "cis8": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12801.0"
+          },
+          "verify": "Resolve tokenAddress via CIS-8004 agent_of; confirm owner + status=Active + card SHA-256 == metadata_hash.",
+          "verification": {
+            "service": "Concordium Agent Registry",
+            "verifyUrl": "https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9XqBaPzbydZm2Wkpg3",
+            "mcp": "https://agent-registry-mcp.concordium.com/mcp",
+            "docs": "https://docs.concordium.com/en/mainnet/technical-reference/agent-registry/concordium-badge.html"
+          }
+        }
+      }
+    ]
+  },
+  "provider": {
+    "organization": "BEZEN",
+    "url": "https://bezenai.com"
+  },
+  "documentationUrl": "https://github.com/cozion1/bezen-accountable-agent",
+  "registrations": [
+    {
+      "agentId": 2001,
+      "agentRegistry": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0"
+    }
+  ]
+}

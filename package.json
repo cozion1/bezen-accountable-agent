@@ -1,0 +1,8 @@
+{
+  "name": "bezen-accountable-agent",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": { "agent": "node src/agent.mjs replies.json", "verify": "node src/verify.mjs 2001" },
+  "dependencies": { "@anthropic-ai/sdk": "^1.18.0", "@concordium/web-sdk": "^12.1.0", "@scure/bip39": "^2.0.0" }
+}

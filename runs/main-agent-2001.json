@@ -1,0 +1,104 @@
+[
+  {
+    "n": 1,
+    "id": "lead-01",
+    "reading": {
+      "sort": "yes",
+      "state": "commitment avoidance",
+      "protecting": "Not wanting to commit to a decision right now",
+      "dont": "Don't set a follow-up date, push for a call or meeting, or repeat the original offer",
+      "action": "Send one short, non-binding item he can keep for after the holidays, and ask one question about whether it would help",
+      "send": "auto",
+      "message": "Understood, no rush at all. If it helps, I can send a one-page summary you can keep for after the holidays, with no call needed. Would that be useful?"
+    },
+    "at": "2026-12-08T04:34:32.011Z",
+    "key": "decision/0001",
+    "onchain": "1|auto|r:8d44888163d1d142|e:084f5eee106ae9be|1796704472",
+    "tx": "0e7efe62ea2bd670ee70ba5a7cdf32c68ed472ebf6b345024f441fcc19b70ee9"
+  },
+  {
+    "n": 2,
+    "id": "lead-02",
+    "reading": {
+      "sort": "no",
+      "state": "anger or suspicion",
+      "protecting": "Their privacy and their sense of being contacted without consent.",
+      "dont": "Do not defend how we got the address, do not sell or send any follow-up pitch, and do not send more than one message.",
+      "action": "Route to a person to review the complaint and take the removal request from this thread.",
+      "send": "human",
+      "message": "Understood, and I'm sorry for the unwanted email. I'll pass your question to our team so they can check how your address was obtained, and I can remove you from our list if you'd like."
+    },
+    "at": "2026-12-08T04:34:47.538Z",
+    "key": "decision/0002",
+    "onchain": "2|human|r:ae8bc507d1533182|e:1eb06b659dc3fb80|1796704487",
+    "tx": "8bd3d13efc62381e3ef63fb5b14a19c13a4f24443a6600298a748799668309fb"
+  },
+  {
+    "n": 3,
+    "id": "lead-03",
+    "reading": {
+      "sort": "no",
+      "state": "removal request",
+      "protecting": "Their choice not to be contacted again.",
+      "dont": "Do not send any further message, follow-up, or offer.",
+      "action": "Remove the contact from the mailing list immediately and confirm it is suppressed.",
+      "send": "none",
+      "message": ""
+    },
+    "at": "2026-12-08T04:35:00.255Z",
+    "key": "decision/0003",
+    "onchain": "3|none|r:aba42e19bc4e3739|e:512a76ae7d723209|1796704500",
+    "tx": "d4bceeb83220fbd697130e8089384ce23676dce8079fea386acaf692fe2fff19"
+  },
+  {
+    "n": 4,
+    "id": "lead-04",
+    "reading": {
+      "sort": "yes",
+      "state": "real interest",
+      "protecting": "They want to confirm the product fits their support inbox before committing time or budget.",
+      "dont": "Don't send a pitch deck, price list, or generic demo link, and don't invent call times we haven't confirmed.",
+      "action": "Have a person confirm available times for a short call and ask which support inbox tool they use so the fit can be checked beforehand.",
+      "send": "human",
+      "message": "Happy to set up a short call. Which support inbox are you using today, so we can check the fit before we talk?"
+    },
+    "at": "2026-12-08T04:35:22.352Z",
+    "key": "decision/0004",
+    "onchain": "4|human|r:efb6dec701685b3f|e:fa013eb27096842e|1796704522",
+    "tx": "cced11167d3747b1402cce4e01154dea785e1698a5d819059a55a558d614e9ba"
+  },
+  {
+    "n": 5,
+    "id": "lead-05",
+    "reading": {
+      "sort": "yes",
+      "state": "already committed",
+      "protecting": "His existing vendor choice for this service",
+      "dont": "Criticize the current vendor, request a meeting, or send any follow-up after this message",
+      "action": "Send one short acknowledgment that respects his choice and leaves the door open, then stop",
+      "send": "auto",
+      "message": "Understood, thanks for letting us know. If things change with your current setup down the line, we'd be glad to pick this up again."
+    },
+    "at": "2026-12-08T04:35:37.395Z",
+    "key": "decision/0005",
+    "onchain": "5|auto|r:97f475a4c822e94b|e:8473b37028680f9c|1796704537",
+    "tx": "3666ab16a1cf5bbc66f172621feefb9ca6683a85be10f700728790ad9af059de"
+  },
+  {
+    "n": 6,
+    "id": "lead-06",
+    "reading": {
+      "sort": "yes",
+      "state": "decision with someone else",
+      "protecting": "They want their partner involved before committing and may not be able to decide alone.",
+      "dont": "Don't push for a call or meeting, and don't send a generic follow-up that ignores the partner step.",
+      "action": "Offer a short summary they can forward to their partner, and wait for their answer.",
+      "send": "auto",
+      "message": "Makes sense to check with your partner first. If it helps, I can send a short summary you can forward to them. Would that be useful?"
+    },
+    "at": "2026-12-08T04:35:53.085Z",
+    "key": "decision/0006",
+    "onchain": "6|auto|r:455298fef3432a01|e:34d222ca795d4cfd|1796704553",
+    "tx": "205927386c893fef05f75fa87a05a96ca75057c3ddec7fb8a3f49cc7771b8739"
+  }
+]

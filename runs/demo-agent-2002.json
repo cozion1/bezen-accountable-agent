@@ -1,0 +1,19 @@
+[
+  {
+    "n": 1,
+    "id": "lead-07",
+    "reading": {
+      "sort": "question",
+      "state": "3",
+      "protecting": "They want to evaluate the offer on their own terms before committing to a conversation or a decision.",
+      "dont": "Don't send a full brochure or price list, and don't push for a call or meeting yet.",
+      "action": "Send one short, focused item and ask which details matter most to them.",
+      "send": "auto",
+      "message": "Happy to. Which of these would be most useful to you: what the service includes, how it works day to day, or pricing?"
+    },
+    "at": "2026-12-08T04:36:38.351Z",
+    "key": "decision/0001",
+    "onchain": "1|auto|r:1f12ffcab9f4283a|e:d47540ec65af7ac0|1796704598",
+    "tx": "7605828c9564028b1e6b4bacf8c1fe6f35b26b425c010af7d7b0a3bf2fadf1c5"
+  }
+]
